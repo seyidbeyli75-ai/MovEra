@@ -32,6 +32,52 @@
     <string name="creatingPassword_txt">Create New Password</string>
     <string name="creatingYourPassword_txt">Create Your New Password</string>
     <string name="superPassword_txt">SuperSecretPassword</string>
+    <string name="home_txt">Home</string>
+    <string name="shawshank_txt">The Shawshank Redemption</string>
+    <string name="characteristics_txt">Psychological tension,Friendship,Hope</string>
+    <string name="top10_txt">Top 10 Movies This Week</string>
+    <string name="see_all_txt">See all</string>
+    <string name="new_releases_txt">New Releases</string>
+    <string name="explore_txt">Explore</string>
+    <string name="search_txt">Search</string>
+    <string name="all_categories_txt">All Categories</string>
+    <string name="playing_movies_txt">Playing Movies</string>
+    <string name="popular_movies_txt">Popular Movies</string>
+    <string name="top_movies_txt">Top Movies</string>
+    <string name="top_10_movies_txt">Top 10 Movie Details</string>
+    <string name="top_10_global_txt">Top 10 Global</string>
+    <string name="action_sci_fi_txt">Action and Sci-Fi</string>
+    <string name="family_animation_txt"> Family and Animation</string>
+    <string name="refreshed_txt">Refreshed for this week</string>
+    <string name="based_on_txt">Based on over 1.4M user streams and ratings</string>
+    <string name="playing_movies_details_txt">Playing Movie Details</string>
+    <string name="all_txt">All</string>
+    <string name="episodes_txt">Episodes</string>
+    <string name="movies_txt">Movies</string>
+    <string name="mark_read_txt">Mark read</string>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 

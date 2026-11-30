@@ -13,7 +13,7 @@ android {
     namespace = "com.example.movera"
     compileSdk {
         version = release(37) {
-
+            minorApiLevel = 1
         }
     }
 
@@ -47,6 +47,7 @@ android {
 
 dependencies {
 
+    implementation(libs.androidx.compose.foundation)
     val nav_version = "2.10.2"
 
     implementation(libs.androidx.core.ktx)
@@ -70,6 +71,7 @@ dependencies {
     debugImplementation(libs.androidx.compose.ui.test.manifest)
 
     implementation("androidx.navigation:navigation-compose:${nav_version}")
+    implementation("com.squareup.okhttp3:logging-interceptor:5.5.1")
 
     implementation("com.squareup.retrofit2:retrofit:3.0.0")
     implementation("com.squareup.retrofit2:converter-gson:3.0.0")
@@ -87,7 +89,6 @@ dependencies {
     implementation("androidx.lifecycle:lifecycle-runtime-compose:2.8.7")
 
     implementation("androidx.datastore:datastore-preferences:1.3.0")
-
 
 
 }

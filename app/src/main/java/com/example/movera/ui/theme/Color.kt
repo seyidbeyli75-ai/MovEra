@@ -16,6 +16,9 @@ val Grey2A: Color  = Color(0xFF1F222A)
 val Grey3D: Color  = Color(0xFF2E333D)
 val GreyEB: Color  = Color(0xFFE5E7EB)
 val MainGrey: Color  = Color(0xFF1E2126)
+val LightRed: Color  = Color(0xFFFFB4AA)
+
+
 
 
 
