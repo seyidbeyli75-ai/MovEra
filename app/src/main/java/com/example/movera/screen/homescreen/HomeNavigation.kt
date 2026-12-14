@@ -23,10 +23,17 @@ fun NavGraphBuilder.homeNavigation(navController: NavController) {
 
         HomeScreen(
             state = state,
+
             event = { homeEvent ->
                 when (homeEvent) {
                     is HomeEvent.TopDetailClick -> {
                         navController.navigate(Route.TopDetailRoute.route)
+                    }
+
+                    is HomeEvent.MovieClick -> {
+                        navController.navigate(
+                            Route.DetailsRoute.route.replace("{movieId}", homeEvent.movieId.toString())
+                        )
                     }
                     is HomeEvent.PlayingDetailClick -> {
                         navController.navigate(Route.PlayingDetailRoute.route)

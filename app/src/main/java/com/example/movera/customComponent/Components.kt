@@ -7,7 +7,6 @@ import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
-import androidx.compose.foundation.layout.aspectRatio
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
@@ -37,7 +36,6 @@ import androidx.compose.ui.graphics.Color.Companion.Black
 import androidx.compose.ui.graphics.Shape
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.layout.ContentScale
-import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.vectorResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.input.VisualTransformation
@@ -48,9 +46,7 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import coil3.compose.AsyncImage
 import com.example.movera.R
-import com.example.movera.customComponent.CustomImageIMDB
 import com.example.movera.model.MovieResponseModel
-import com.example.movera.model.MovieResponseModelItem
 import com.example.movera.navigation.Route
 import com.example.movera.ui.theme.Grey2A
 import com.example.movera.ui.theme.Grey3D
@@ -205,6 +201,8 @@ fun CustomText(
     color: Color = Color.White,
     fontSize: TextUnit = 14.sp,
     fontWeight: FontWeight = FontWeight.Normal,
+    maxLines: Int = Int.MAX_VALUE,
+    overflow: TextOverflow = TextOverflow.Clip,
     textAlign: TextAlign = TextAlign.Center
 ) {
     Text(
@@ -224,6 +222,7 @@ fun CustomImageIMDB(
     shape: Shape = RoundedCornerShape(12.dp),
     onClick: () -> Unit = {},
     modifier: Modifier = Modifier
+
 ) {
     val rating = String.format(Locale.US, "%.1f", movie.voteAverage ?: 0.0)
     Box(
@@ -238,6 +237,8 @@ fun CustomImageIMDB(
             contentDescription = null,
             contentScale = ContentScale.Crop,
             modifier = Modifier.fillMaxSize()
+
+
         )
 
         if (rating.isNotEmpty()) {
@@ -273,8 +274,10 @@ fun CustomBottomBar(
 ) {
     val activeRoutes = setOf(
         Route.HomeRoute.route,
-        Route.ExploreRoute.route
-    )
+        Route.ExploreRoute.route,
+        Route.MyListRoute.route,
+
+        )
 
     NavigationBar(containerColor = Color.Black) {
         items.forEach { item ->

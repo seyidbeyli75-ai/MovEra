@@ -15,13 +15,17 @@ import androidx.navigation.compose.rememberNavController
 import com.example.movera.R
 import com.example.movera.customComponent.BottomItem
 import com.example.movera.customComponent.CustomBottomBar
+import com.example.movera.screen.actormoviesscreen.actorMoviesNavigation
+import com.example.movera.screen.commentscreen.commentsNavigation
 import com.example.movera.screen.createscreen.createNavigation
+import com.example.movera.screen.detailscreen.detailNavigation
 import com.example.movera.screen.explorescreen.exploreNavigation
 import com.example.movera.screen.fillprofilescreen.fillprofileNavigation
 import com.example.movera.screen.forgotscreen.forgotNavigation
 import com.example.movera.screen.homescreen.homeNavigation
 import com.example.movera.screen.letscreen.letNavigation
 import com.example.movera.screen.loginscreen.loginNavigation
+import com.example.movera.screen.mylistscreen.myListNavigation
 import com.example.movera.screen.playingdetailscreen.playingdetailNavigation
 import com.example.movera.screen.signscreen.signNavigation
 import com.example.movera.screen.splashscreen.splashNavigation
@@ -44,7 +48,8 @@ fun AppNavGraph() {
 
     val allowedBottomRoutes = setOf(
         Route.HomeRoute.route,
-        Route.ExploreRoute.route
+        Route.ExploreRoute.route,
+        Route.MyListRoute.route
     )
     val showBottomBar = currentRoute in allowedBottomRoutes
 
@@ -78,19 +83,25 @@ fun AppNavGraph() {
         ) {
             startNavigation(navController)
             splashNavigation(navController)
+            detailNavigation(navController)
             forgotNavigation(navController)
             letNavigation(navController)
             createNavigation(navController)
+            actorMoviesNavigation(navController)
+            commentsNavigation(navController)
+
+
 
             //newpasswordNavigation(navController)
 
             fillprofileNavigation(navController)
-            composable(route = Route.MyListRoute.route) { Text("My List", color = Color.White) }
             composable(route = Route.DownloadRoute.route) { Text("Download", color = Color.White) }
             composable(route = Route.ProfileRoute.route) { Text("Profile", color = Color.White) }
 
              signNavigation(navController)
             topdetailNavigation(navController)
+            myListNavigation(navController)
+
             playingdetailNavigation(navController)
             exploreNavigation(navController)
 

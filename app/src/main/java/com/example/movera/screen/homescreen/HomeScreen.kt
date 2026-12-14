@@ -1,5 +1,6 @@
 package com.example.movera.screen.homescreen
 
+import android.R.attr.onClick
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
@@ -263,8 +264,13 @@ fun HomeScreen(
                     CustomImageIMDB(item,
                         modifier = Modifier
                             .width(144.dp)
-                            .height(216.dp))
-                }
+                            .height(216.dp),
+                        onClick = {
+                            item.id?.let { id ->
+                                event(HomeEvent.MovieClick(movieId = id))
+                            }
+                        }   )
+                                    }
             }
             }
         item {
@@ -296,7 +302,12 @@ fun HomeScreen(
                     CustomImageIMDB(item,
                         modifier = Modifier
                             .width(144.dp)
-                            .height(216.dp))
+                            .height(216.dp),
+                        onClick = {
+                            item.id?.let { id ->
+                                event(HomeEvent.MovieClick(movieId = id))
+                            }
+                        })
                 }
             }
         }

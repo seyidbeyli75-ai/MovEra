@@ -172,6 +172,7 @@ data class HomeUiState(
 
 sealed interface HomeEvent {
     object getPopulaMovies : HomeEvent
+    data class MovieClick(val movieId: Int) : HomeEvent
     object getPlayingMovies : HomeEvent
 
     object getTopMovies : HomeEvent
