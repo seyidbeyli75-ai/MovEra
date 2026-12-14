@@ -14,7 +14,7 @@ Android mobile application built with Kotlin and Jetpack Compose.
 |  <img src="screenshots/home.png" width="220"/>  | <img src="screenshots/explore.png" width="220"/> | <img src="screenshots/playing_detail.png" width="220"/> |  <img src="screenshots/top_detail.png" width="220"/>  |
 |                     Explore                     |                  Movie Details                   |                         Comments                        |                     My List Empty                     |
 |                       ---                       |                       ---                        |
-| <img src="screenshots/explore.png" width="250"> | <img src="screenshots/details.png" width="250">  |    <img src="screenshots/comments.png" width="250">     | <img src="screenshots/my_list_empty.png" width="250"> |  
+| <img src="screenshots/explore.png" width="250"> |  <img src="screenshots/detail.png" width="250">  |    <img src="screenshots/comments.png" width="250">     | <img src="screenshots/my_list_empty.png" width="250"> |  
 |                       ---                       |                       ---                        |
 |My List Saved|
 |<img src="screenshots/my_list_saved.png" width="250"> |
